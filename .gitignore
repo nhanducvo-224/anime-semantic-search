@@ -8,6 +8,10 @@ venv/
 .vscode/
 .idea/
 
+flagged/
+.gradio/
+gradio_cached_examples/
+
 *.jsonl
 *.index
 anime_embeddings_dataset/

@@ -1,0 +1,8 @@
+requests
+pandas
+datasets
+transformers
+torch
+faiss-cpu
+huggingface_hub
+gradio

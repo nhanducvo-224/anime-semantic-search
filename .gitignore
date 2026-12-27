@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+*.jsonl
+*.index
+anime_embeddings_dataset/
